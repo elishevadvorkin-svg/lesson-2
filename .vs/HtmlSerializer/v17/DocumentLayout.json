@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user1\\Desktop\\\u05D0\u05DC\u05D9\u05E9\u05E9\u05E9\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\HtmlSerializer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{88B04E96-FCF1-41EE-AE69-8C5DD25FAEAE}|HtmlSerializer\\HtmlSerializer.csproj|c:\\users\\user1\\desktop\\\u05D0\u05DC\u05D9\u05E9\u05E9\u05E9\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\htmlserializer\\htmlserializer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88B04E96-FCF1-41EE-AE69-8C5DD25FAEAE}|HtmlSerializer\\HtmlSerializer.csproj|solutionrelative:htmlserializer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88B04E96-FCF1-41EE-AE69-8C5DD25FAEAE}|HtmlSerializer\\HtmlSerializer.csproj|c:\\users\\user1\\desktop\\\u05D0\u05DC\u05D9\u05E9\u05E9\u05E9\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\htmlserializer\\htmlserializer\\htmlhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88B04E96-FCF1-41EE-AE69-8C5DD25FAEAE}|HtmlSerializer\\HtmlSerializer.csproj|solutionrelative:htmlserializer\\htmlhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88B04E96-FCF1-41EE-AE69-8C5DD25FAEAE}|HtmlSerializer\\HtmlSerializer.csproj|c:\\users\\user1\\desktop\\\u05D0\u05DC\u05D9\u05E9\u05E9\u05E9\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\htmlserializer\\htmlserializer\\htmlelementextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88B04E96-FCF1-41EE-AE69-8C5DD25FAEAE}|HtmlSerializer\\HtmlSerializer.csproj|solutionrelative:htmlserializer\\htmlelementextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88B04E96-FCF1-41EE-AE69-8C5DD25FAEAE}|HtmlSerializer\\HtmlSerializer.csproj|c:\\users\\user1\\desktop\\\u05D0\u05DC\u05D9\u05E9\u05E9\u05E9\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\htmlserializer\\htmlserializer\\htmlelement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88B04E96-FCF1-41EE-AE69-8C5DD25FAEAE}|HtmlSerializer\\HtmlSerializer.csproj|solutionrelative:htmlserializer\\htmlelement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88B04E96-FCF1-41EE-AE69-8C5DD25FAEAE}|HtmlSerializer\\HtmlSerializer.csproj|c:\\users\\user1\\desktop\\\u05D0\u05DC\u05D9\u05E9\u05E9\u05E9\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\htmlserializer\\htmlserializer\\selector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88B04E96-FCF1-41EE-AE69-8C5DD25FAEAE}|HtmlSerializer\\HtmlSerializer.csproj|solutionrelative:htmlserializer\\selector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88B04E96-FCF1-41EE-AE69-8C5DD25FAEAE}|HtmlSerializer\\HtmlSerializer.csproj|c:\\users\\user1\\desktop\\\u05D0\u05DC\u05D9\u05E9\u05E9\u05E9\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\htmlserializer\\htmlserializer\\htmlserializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88B04E96-FCF1-41EE-AE69-8C5DD25FAEAE}|HtmlSerializer\\HtmlSerializer.csproj|solutionrelative:htmlserializer\\htmlserializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HtmlElementExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Desktop\\\u05D0\u05DC\u05D9\u05E9\u05E9\u05E9\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\HtmlSerializer\\HtmlSerializer\\HtmlElementExtensions.cs",
+              "RelativeDocumentMoniker": "HtmlSerializer\\HtmlElementExtensions.cs",
+              "ToolTip": "C:\\Users\\user1\\Desktop\\\u05D0\u05DC\u05D9\u05E9\u05E9\u05E9\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\HtmlSerializer\\HtmlSerializer\\HtmlElementExtensions.cs",
+              "RelativeToolTip": "HtmlSerializer\\HtmlElementExtensions.cs",
+              "ViewState": "AQIAAGcAAAAAAAAAAAAAAFgAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T15:09:43.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Desktop\\\u05D0\u05DC\u05D9\u05E9\u05E9\u05E9\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\HtmlSerializer\\HtmlSerializer\\Program.cs",
+              "RelativeDocumentMoniker": "HtmlSerializer\\Program.cs",
+              "ToolTip": "C:\\Users\\user1\\Desktop\\\u05D0\u05DC\u05D9\u05E9\u05E9\u05E9\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\HtmlSerializer\\HtmlSerializer\\Program.cs",
+              "RelativeToolTip": "HtmlSerializer\\Program.cs",
+              "ViewState": "AQIAABUAAAAAAAAAAAAAAAcAAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T14:24:19.091Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HtmlHelper.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Desktop\\\u05D0\u05DC\u05D9\u05E9\u05E9\u05E9\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\HtmlSerializer\\HtmlSerializer\\HtmlHelper.cs",
+              "RelativeDocumentMoniker": "HtmlSerializer\\HtmlHelper.cs",
+              "ToolTip": "C:\\Users\\user1\\Desktop\\\u05D0\u05DC\u05D9\u05E9\u05E9\u05E9\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\HtmlSerializer\\HtmlSerializer\\HtmlHelper.cs",
+              "RelativeToolTip": "HtmlSerializer\\HtmlHelper.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T15:04:44.341Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Selector.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Desktop\\\u05D0\u05DC\u05D9\u05E9\u05E9\u05E9\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\HtmlSerializer\\HtmlSerializer\\Selector.cs",
+              "RelativeDocumentMoniker": "HtmlSerializer\\Selector.cs",
+              "ToolTip": "C:\\Users\\user1\\Desktop\\\u05D0\u05DC\u05D9\u05E9\u05E9\u05E9\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\HtmlSerializer\\HtmlSerializer\\Selector.cs",
+              "RelativeToolTip": "HtmlSerializer\\Selector.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T15:08:29.999Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HtmlSerializer.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Desktop\\\u05D0\u05DC\u05D9\u05E9\u05E9\u05E9\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\HtmlSerializer\\HtmlSerializer\\HtmlSerializer.cs",
+              "RelativeDocumentMoniker": "HtmlSerializer\\HtmlSerializer.cs",
+              "ToolTip": "C:\\Users\\user1\\Desktop\\\u05D0\u05DC\u05D9\u05E9\u05E9\u05E9\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\HtmlSerializer\\HtmlSerializer\\HtmlSerializer.cs",
+              "RelativeToolTip": "HtmlSerializer\\HtmlSerializer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T15:07:24.477Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HtmlElement.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Desktop\\\u05D0\u05DC\u05D9\u05E9\u05E9\u05E9\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\HtmlSerializer\\HtmlSerializer\\HtmlElement.cs",
+              "RelativeDocumentMoniker": "HtmlSerializer\\HtmlElement.cs",
+              "ToolTip": "C:\\Users\\user1\\Desktop\\\u05D0\u05DC\u05D9\u05E9\u05E9\u05E9\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\HtmlSerializer\\HtmlSerializer\\HtmlElement.cs",
+              "RelativeToolTip": "HtmlSerializer\\HtmlElement.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAAAcwCAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T15:00:27.652Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
